@@ -10,6 +10,11 @@ function App() {
 
       <main>
         <section className="hero">
+          <div className="hero-label">
+            <span>Independent Creative Studio</span>
+            <span>Est. 2026</span>
+          </div>
+          
           <h1 className="hero-title">
             <span>Beyond</span>{" "}
             <span>the</span>{" "}
