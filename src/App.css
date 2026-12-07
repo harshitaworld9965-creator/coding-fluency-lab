@@ -82,3 +82,14 @@
   letter-spacing: -0.04em;
   margin: 0;
 }
+
+.artwork {
+  width: 160px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.artwork svg{
+  display: block;
+  width: 100%;
+}
