@@ -20,3 +20,13 @@
 .edition {
   font-size: 12px;
 }
+
+.hero-title span {
+  display: block;
+}
+
+.hero-title {
+  font-size: 120px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
