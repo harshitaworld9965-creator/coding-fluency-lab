@@ -71,6 +71,11 @@ function App() {
           </article>
         </section>
       </main>
+
+      <footer className="footer">
+        <span>FORMA 2026</span>
+        <span>A space for curious minds.</span>
+      </footer>
     </div>
   );
 }
